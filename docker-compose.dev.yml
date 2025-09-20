@@ -1,0 +1,30 @@
+# Development version without nginx proxy
+version: '3.8'
+
+services:
+  quickbite-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: quickbite-api-dev
+    ports:
+      - "3000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/quickbite.db
+    volumes:
+      - quickbite-dev-data:/app/data
+      # Mount source code for development (optional - for hot reload)
+      # - ./QuickBite.API:/app/src:ro
+    restart: unless-stopped
+    networks:
+      - quickbite-dev-network
+
+volumes:
+  quickbite-dev-data:
+    driver: local
+
+networks:
+  quickbite-dev-network:
+    driver: bridge

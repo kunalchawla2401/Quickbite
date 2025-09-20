@@ -1,0 +1,18 @@
+# Swagger UI Screenshots
+
+This folder contains screenshots of the Swagger UI documentation interface.
+
+## Suggested Screenshots:
+- Swagger UI homepage with all endpoints
+- Individual endpoint documentation
+- Try it out functionality
+- Request/response examples
+- Schema definitions
+- API authentication (if implemented)
+- Interactive testing examples
+
+## File naming examples:
+- `swagger-ui-homepage.png`
+- `swagger-menu-items-endpoint.png`
+- `swagger-try-it-out-example.png`
+- `swagger-schema-definitions.png`

@@ -1,0 +1,81 @@
+# Docker ignore file for QuickBite API
+# This file specifies which files and directories should be excluded from the Docker build context
+
+# .NET build artifacts
+**/bin/
+**/obj/
+**/out/
+**/*.user
+**/*.suo
+**/*.userprefs
+**/*.pidb
+**/*.booproj
+
+# NuGet packages
+**/packages/
+**/*.nupkg
+
+# Database files
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/Database/
+
+# Logs
+**/logs/
+**/*.log
+
+# Test results
+**/TestResults/
+**/coverage/
+**/*.trx
+**/*.coverage
+**/*.coveragexml
+
+# IDE files
+**/.vs/
+**/.vscode/
+**/.idea/
+**/*.swp
+**/*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker files (don't include other docker files in build context)
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Documentation
+README.md
+*.md
+docs/
+screenshots/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# SSL certificates (security)
+ssl/
+*.pem
+*.key
+*.crt
+
+# Temporary files
+tmp/
+temp/
